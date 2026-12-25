@@ -4,263 +4,263 @@
     "nameAr": "كلاسيك فلافي",
     "nameEn": "Fluffy Classic",
     "category": "fluffy",
-    "iconCount": 24,
-    "accentHex": "#3B82F6",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_classic.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_classic.zip",
-    "sizeKb": 2485
+    "iconCount": 16,
+    "accentHex": "#4F46E5",
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_classic.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_classic.zip?v=2",
+    "sizeKb": 1910
   },
   {
     "id": "fluffy_pastel",
     "nameAr": "باستيل ناعم",
     "nameEn": "Fluffy Pastel",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#F472B6",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_pastel.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_pastel.zip",
-    "sizeKb": 2246
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_pastel.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_pastel.zip?v=2",
+    "sizeKb": 1696
   },
   {
     "id": "fluffy_midnight",
     "nameAr": "فلافي ليلي",
     "nameEn": "Fluffy Midnight",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#6366F1",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_midnight.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_midnight.zip",
-    "sizeKb": 2227
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_midnight.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_midnight.zip?v=2",
+    "sizeKb": 1852
   },
   {
     "id": "fluffy_cotton_candy",
     "nameAr": "غزل البنات",
     "nameEn": "Cotton Candy",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#EC4899",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_cotton_candy.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_cotton_candy.zip",
-    "sizeKb": 2456
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_cotton_candy.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_cotton_candy.zip?v=2",
+    "sizeKb": 1690
   },
   {
     "id": "fluffy_mocha_cream",
     "nameAr": "موكا وكريم",
     "nameEn": "Mocha Cream",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#92400E",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_mocha_cream.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_mocha_cream.zip",
-    "sizeKb": 2400
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_mocha_cream.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_mocha_cream.zip?v=2",
+    "sizeKb": 1839
   },
   {
     "id": "fluffy_neon_fur",
     "nameAr": "نيون فلافي",
     "nameEn": "Neon Fur",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#06B6D4",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_neon_fur.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_neon_fur.zip",
-    "sizeKb": 2566
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_neon_fur.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_neon_fur.zip?v=2",
+    "sizeKb": 1937
   },
   {
     "id": "fluffy_snow_bear",
     "nameAr": "دب الثلج",
     "nameEn": "Snow Bear",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#94A3B8",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_snow_bear.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_snow_bear.zip",
-    "sizeKb": 2081
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_snow_bear.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_snow_bear.zip?v=2",
+    "sizeKb": 1682
   },
   {
     "id": "fluffy_sakura",
     "nameAr": "ساكورا وردي",
     "nameEn": "Fluffy Sakura",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#FB7185",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_sakura.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_sakura.zip",
-    "sizeKb": 2439
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_sakura.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_sakura.zip?v=2",
+    "sizeKb": 1830
   },
   {
     "id": "fluffy_ocean",
     "nameAr": "المحيط الأزرق",
     "nameEn": "Fluffy Ocean",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#0284C7",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_ocean.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_ocean.zip",
-    "sizeKb": 2562
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_ocean.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_ocean.zip?v=2",
+    "sizeKb": 1806
   },
   {
     "id": "fluffy_sunset",
     "nameAr": "غروب الشمس",
     "nameEn": "Fluffy Sunset",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#F97316",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_sunset.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_sunset.zip",
-    "sizeKb": 2545
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_sunset.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_sunset.zip?v=2",
+    "sizeKb": 1905
   },
   {
     "id": "fluffy_matcha",
     "nameAr": "ماتشا أخضر",
     "nameEn": "Fluffy Matcha",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#65A30D",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_matcha.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_matcha.zip",
-    "sizeKb": 2520
-  },
-  {
-    "id": "fluffy_lavender",
-    "nameAr": "لافندر ناعم",
-    "nameEn": "Fluffy Lavender",
-    "category": "fluffy",
-    "iconCount": 24,
-    "accentHex": "#8B5CF6",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_lavender.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_lavender.zip",
-    "sizeKb": 2513
-  },
-  {
-    "id": "fluffy_royal_gold",
-    "nameAr": "ملكي ذهبي",
-    "nameEn": "Royal Gold",
-    "category": "fluffy",
-    "iconCount": 24,
-    "accentHex": "#D97706",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_royal_gold.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_royal_gold.zip",
-    "sizeKb": 2530
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_matcha.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_matcha.zip?v=2",
+    "sizeKb": 1800
   },
   {
     "id": "fluffy_berry",
     "nameAr": "توت بري",
     "nameEn": "Fluffy Berry",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#BE185D",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_berry.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_berry.zip",
-    "sizeKb": 2513
-  },
-  {
-    "id": "fluffy_cyber_mint",
-    "nameAr": "مينت سايبر",
-    "nameEn": "Cyber Mint",
-    "category": "fluffy",
-    "iconCount": 24,
-    "accentHex": "#10B981",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_cyber_mint.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_cyber_mint.zip",
-    "sizeKb": 2515
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_berry.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_berry.zip?v=2",
+    "sizeKb": 1945
   },
   {
     "id": "fluffy_honey_bee",
     "nameAr": "عسل نحل",
     "nameEn": "Honey Bee",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#EAB308",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_honey_bee.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_honey_bee.zip",
-    "sizeKb": 2535
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_honey_bee.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_honey_bee.zip?v=2",
+    "sizeKb": 1941
+  },
+  {
+    "id": "fluffy_lavender",
+    "nameAr": "لافندر ناعم",
+    "nameEn": "Fluffy Lavender",
+    "category": "fluffy",
+    "iconCount": 16,
+    "accentHex": "#8B5CF6",
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_lavender.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_lavender.zip?v=2",
+    "sizeKb": 1863
+  },
+  {
+    "id": "fluffy_royal_gold",
+    "nameAr": "ملكي ذهبي",
+    "nameEn": "Royal Gold",
+    "category": "fluffy",
+    "iconCount": 16,
+    "accentHex": "#D97706",
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_royal_gold.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_royal_gold.zip?v=2",
+    "sizeKb": 1885
+  },
+  {
+    "id": "fluffy_cyber_mint",
+    "nameAr": "مينت سايبر",
+    "nameEn": "Cyber Mint",
+    "category": "fluffy",
+    "iconCount": 16,
+    "accentHex": "#10B981",
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_cyber_mint.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_cyber_mint.zip?v=2",
+    "sizeKb": 1872
   },
   {
     "id": "fluffy_denim",
     "nameAr": "جينز فلافي",
     "nameEn": "Fluffy Denim",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#3B82F6",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_denim.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_denim.zip",
-    "sizeKb": 2482
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_denim.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_denim.zip?v=2",
+    "sizeKb": 1725
   },
   {
     "id": "fluffy_peach_cloud",
     "nameAr": "سحابة خوخ",
     "nameEn": "Peach Cloud",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#FB923C",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_peach_cloud.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_peach_cloud.zip",
-    "sizeKb": 2356
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_peach_cloud.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_peach_cloud.zip?v=2",
+    "sizeKb": 1751
   },
   {
     "id": "fluffy_emerald",
     "nameAr": "زمردي فلافي",
     "nameEn": "Fluffy Emerald",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#059669",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_emerald.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_emerald.zip",
-    "sizeKb": 2409
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_emerald.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_emerald.zip?v=2",
+    "sizeKb": 1898
   },
   {
     "id": "fluffy_teddy",
     "nameAr": "تيدي بير",
     "nameEn": "Fluffy Teddy",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#B45309",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_teddy.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_teddy.zip",
-    "sizeKb": 2425
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_teddy.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_teddy.zip?v=2",
+    "sizeKb": 1859
   },
   {
     "id": "fluffy_candy_pop",
     "nameAr": "كاندي بوب",
     "nameEn": "Candy Pop",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#F43F5E",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_candy_pop.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_candy_pop.zip",
-    "sizeKb": 2531
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_candy_pop.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_candy_pop.zip?v=2",
+    "sizeKb": 1749
   },
   {
     "id": "fluffy_galaxy",
     "nameAr": "مجرة فلافي",
     "nameEn": "Fluffy Galaxy",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#A855F7",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_galaxy.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_galaxy.zip",
-    "sizeKb": 2589
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_galaxy.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_galaxy.zip?v=2",
+    "sizeKb": 1995
   },
   {
     "id": "fluffy_rose_gold",
     "nameAr": "روز جولد",
     "nameEn": "Rose Gold",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#D49A9A",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_rose_gold.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_rose_gold.zip",
-    "sizeKb": 2225
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_rose_gold.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_rose_gold.zip?v=2",
+    "sizeKb": 1643
   },
   {
     "id": "fluffy_monochrome",
     "nameAr": "أبيض وأسود",
     "nameEn": "Fluffy Mono",
     "category": "fluffy",
-    "iconCount": 24,
+    "iconCount": 16,
     "accentHex": "#475569",
-    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_monochrome.png",
-    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_monochrome.zip",
-    "sizeKb": 1822
+    "previewUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/previews/fluffy_monochrome.png?v=2",
+    "zipUrl": "https://raw.githubusercontent.com/Mohamed-Medo-1st/Data/main/packs/fluffy_monochrome.zip?v=2",
+    "sizeKb": 901
   }
 ]
